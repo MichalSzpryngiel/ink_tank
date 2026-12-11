@@ -1,0 +1,27 @@
+/* Ink Tank - strona w stylu zeszytu w kratkę */
+:root { --ink: #22222e; --blue: #1f45b8; --red: #d41f26; --paper: #fbf9f2; --grid: rgba(140, 178, 224, .35); }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); line-height: 1.6;
+  font-family: "Chalkboard SE", "Comic Neue", "Segoe Print", -apple-system, "Helvetica Neue", sans-serif;
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 60px; }
+.margin-line { position: fixed; top: 0; bottom: 0; left: 44px; width: 2px; background: rgba(212, 31, 38, .45); }
+header { text-align: center; margin-bottom: 28px; }
+header img { width: 132px; height: 132px; border-radius: 28px; box-shadow: 0 2px 0 var(--ink); border: 2px solid var(--ink); }
+h1 { font-size: 2.6em; margin: .3em 0 0; }
+h1 span { border-bottom: 4px solid var(--blue); }
+h2 { font-size: 1.3em; margin-top: 2em; }
+.tagline { font-size: 1.15em; color: #555; }
+ul { padding-left: 1.2em; }
+li { margin: .3em 0; }
+.box { background: rgba(255, 255, 255, .75); border: 2px solid var(--ink); border-radius: 6px; padding: 14px 18px; margin: 18px 0; }
+.button { display: inline-block; padding: 10px 22px; border: 3px solid var(--blue); border-radius: 8px; color: var(--blue);
+          text-decoration: none; font-weight: bold; background: #fff; }
+a { color: var(--blue); }
+.lang { border-top: 2px dashed #aab; margin-top: 3em; padding-top: 1.5em; }
+footer { margin-top: 3em; font-size: .9em; color: #666; text-align: center; }
+.check { color: var(--red); font-weight: bold; }
